@@ -1,0 +1,1284 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="TOOLS UTILITY MOD - Modern Android Utility Tools. Satu tempat untuk berbagai kebutuhan utilitas perangkat Android.">
+<title>TOOLS UTILITY MOD - Official Website</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg: #080b16;
+    --card: #11182a;
+    --card2: #151e33;
+    --blue: #258cff;
+    --purple: #8655ff;
+    --text: #f5f7ff;
+    --muted: #929bb2;
+    --border: rgba(255,255,255,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* BACKGROUND */
+
+.background-glow {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: .15;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow-one {
+    background: #176eff;
+    top: -150px;
+    left: -150px;
+}
+
+.glow-two {
+    background: #792cff;
+    right: -150px;
+    top: 500px;
+}
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8,11,22,.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 22px;
+    background: linear-gradient(135deg,#168cff,#713bff);
+    box-shadow: 0 0 25px rgba(37,140,255,.3);
+}
+
+.brand-name {
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: .5px;
+}
+
+.brand-name span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-download {
+    padding: 12px 19px;
+    background: linear-gradient(120deg,var(--blue),var(--purple));
+    color: white;
+    border-radius: 10px;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: 0;
+    font-size: 27px;
+}
+
+/* HERO */
+
+.hero {
+    padding: 105px 0 95px;
+    position: relative;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border: 1px solid rgba(37,140,255,.3);
+    border-radius: 30px;
+    color: #79b8ff;
+    background: rgba(37,140,255,.08);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.tag-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #35d99a;
+    box-shadow: 0 0 10px #35d99a;
+}
+
+.hero h1 {
+    font-size: clamp(37px,5.5vw,65px);
+    font-weight: 900;
+    line-height: 1.12;
+    margin: 25px 0;
+    letter-spacing: -2px;
+}
+
+.gradient-text {
+    background: linear-gradient(100deg,#38a0ff,#9a6bff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    max-width: 540px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 23px;
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: linear-gradient(120deg,#258cff,#7748ff);
+    color: white;
+    box-shadow: 0 8px 30px rgba(37,140,255,.2);
+}
+
+.btn-secondary {
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,.04);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.15);
+}
+
+.hero-note {
+    font-size: 11px !important;
+    margin-top: 19px;
+}
+
+/* APP PREVIEW */
+
+.preview-area {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.phone {
+    width: 275px;
+    padding: 13px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 35px;
+    background: linear-gradient(145deg,#1b2740,#080d1c);
+    box-shadow: 0 25px 80px rgba(0,0,0,.5),
+                0 0 65px rgba(37,140,255,.15);
+    transform: rotate(3deg);
+}
+
+.phone-screen {
+    min-height: 455px;
+    padding: 22px 16px;
+    border-radius: 25px;
+    background: #0b1222;
+}
+
+.phone-top {
+    display: flex;
+    justify-content: space-between;
+    color: #a7b4ca;
+    font-size: 10px;
+}
+
+.phone-logo {
+    width: 85px;
+    height: 85px;
+    margin: 28px auto 17px;
+    display: grid;
+    place-items: center;
+    border-radius: 25px;
+    font-size: 43px;
+    background: linear-gradient(135deg,#218dff,#713eff);
+    box-shadow: 0 0 35px rgba(37,140,255,.3);
+}
+
+.phone-title {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.phone-sub {
+    text-align: center;
+    color: var(--muted);
+    font-size: 9px;
+    margin-top: 7px;
+}
+
+.phone-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    margin-top: 27px;
+}
+
+.phone-item {
+    padding: 17px 8px;
+    text-align: center;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 13px;
+}
+
+.phone-item div {
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.phone-item span {
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* STATS */
+
+.stats {
+    padding: 28px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,.015);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+}
+
+.stat strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.stat span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* GENERAL SECTION */
+
+section.content-section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 48px;
+}
+
+.section-heading small {
+    color: var(--blue);
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-size: clamp(27px,4vw,39px);
+    margin: 15px 0;
+    font-weight: 900;
+}
+
+.section-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+/* FEATURES */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    padding: 27px;
+    background: linear-gradient(145deg,#131d33,#0e1424);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(37,140,255,.5);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.feature-icon {
+    width: 49px;
+    height: 49px;
+    display: grid;
+    place-items: center;
+    background: rgba(37,140,255,.12);
+    border: 1px solid rgba(37,140,255,.2);
+    border-radius: 14px;
+    font-size: 23px;
+    margin-bottom: 21px;
+}
+
+.feature-card h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    padding: 40px;
+    border: 1px solid var(--border);
+    background: linear-gradient(130deg,#131e35,#101526);
+    border-radius: 22px;
+}
+
+.about-box h2 {
+    font-size: 31px;
+    margin: 17px 0;
+}
+
+.about-box p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.about-list {
+    display: grid;
+    gap: 15px;
+}
+
+.about-item {
+    padding: 16px;
+    background: rgba(255,255,255,.035);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.check {
+    color: #45dda2;
+    font-size: 19px;
+}
+
+/* DOWNLOAD */
+
+.download-section {
+    padding: 80px 0;
+}
+
+.download-box {
+    padding: 55px 25px;
+    text-align: center;
+    border-radius: 24px;
+    border: 1px solid rgba(37,140,255,.3);
+    background:
+      radial-gradient(circle at 50% 0%,rgba(37,140,255,.22),transparent 65%),
+      #11182a;
+}
+
+.download-box h2 {
+    font-size: clamp(25px,4vw,40px);
+    margin: 17px 0;
+}
+
+.download-box p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 540px;
+    margin: 0 auto 25px;
+}
+
+.version-info {
+    display: flex;
+    justify-content: center;
+    gap: 23px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* SECURITY */
+
+.security-card {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 18px;
+    padding: 25px;
+    background: rgba(53,217,154,.045);
+    border: 1px solid rgba(53,217,154,.2);
+    border-radius: 16px;
+}
+
+.security-icon {
+    font-size: 35px;
+}
+
+.security-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.security-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+/* FAQ */
+
+.faq-list {
+    max-width: 750px;
+    margin: auto;
+    display: grid;
+    gap: 12px;
+}
+
+.faq-item {
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: var(--card);
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+.faq-icon {
+    font-size: 20px;
+    transition: .3s;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 45px 0 25px;
+    border-top: 1px solid var(--border);
+    background: #070a13;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-bottom: 35px;
+}
+
+.footer-description {
+    max-width: 330px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.footer-links h4 {
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+.footer-links a {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin: 12px 0;
+}
+
+.footer-links a:hover {
+    color: var(--blue);
+}
+
+.copyright {
+    border-top: 1px solid var(--border);
+    padding-top: 23px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #0b1120;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 23px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 55px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-note {
+        text-align: center;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-box {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:550px) {
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section.content-section {
+        padding: 70px 0;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat strong {
+        font-size: 17px;
+    }
+
+    .stat span {
+        font-size: 9px;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+
+    .phone {
+        width: 255px;
+    }
+
+    .download-box {
+        padding: 40px 18px;
+    }
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container navbar">
+
+<a href="#home" class="brand">
+    <div class="brand-icon">🧰</div>
+    <div class="brand-name">
+        TOOLS <span>UTILITY MOD</span>
+    </div>
+</a>
+
+<nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#security">Security</a>
+    <a href="#faq">FAQ</a>
+    <a href="#download" class="nav-download">Download APK</a>
+</nav>
+
+<button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<main>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div>
+    <div class="tag">
+        <span class="tag-dot"></span>
+        ANDROID UTILITY PLATFORM
+    </div>
+
+    <h1>
+        YOUR DEVICE.<br>
+        YOUR <span class="gradient-text">CONTROL.</span>
+    </h1>
+
+    <p>
+        Selamat datang di TOOLS UTILITY MOD.
+        Platform utilitas Android dengan tampilan modern,
+        fitur praktis, dan pengalaman penggunaan yang
+        dirancang lebih sederhana.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#download" class="btn btn-primary">
+            ⬇ Download APK
+        </a>
+
+        <a href="#features" class="btn btn-secondary">
+            Explore Features →
+        </a>
+    </div>
+
+    <p class="hero-note">
+        Android Utility Tools · Modern Interface · Easy Access
+    </p>
+</div>
+
+<div class="preview-area">
+    <div class="phone">
+        <div class="phone-screen">
+
+            <div class="phone-top">
+                <span>9:41</span>
+                <span>●●● 100%</span>
+            </div>
+
+            <div class="phone-logo">🧰</div>
+
+            <div class="phone-title">
+                TOOLS UTILITY MOD
+            </div>
+
+            <div class="phone-sub">
+                SMART TOOLS FOR ANDROID
+            </div>
+
+            <div class="phone-grid">
+                <div class="phone-item">
+                    <div>⚙️</div>
+                    <span>System Tools</span>
+                </div>
+
+                <div class="phone-item">
+                    <div>🛡️</div>
+                    <span>Security</span>
+                </div>
+
+                <div class="phone-item">
+                    <div>📁</div>
+                    <span>File Manager</span>
+                </div>
+
+                <div class="phone-item">
+                    <div>📊</div>
+                    <span>Device Info</span>
+                </div>
+
+                <div class="phone-item">
+                    <div>🔧</div>
+                    <span>Utilities</span>
+                </div>
+
+                <div class="phone-item">
+                    <div>⚡</div>
+                    <span>Quick Tools</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+<div class="container stats-grid">
+
+    <div class="stat">
+        <strong>Android</strong>
+        <span>Platform</span>
+    </div>
+
+    <div class="stat">
+        <strong>Utility</strong>
+        <span>Application Type</span>
+    </div>
+
+    <div class="stat">
+        <strong>1.0.0</strong>
+        <span>Initial Version</span>
+    </div>
+
+</div>
+</div>
+
+<!-- FEATURES -->
+
+<section class="content-section" id="features">
+<div class="container">
+
+<div class="section-heading reveal">
+    <small>APPLICATION FEATURES</small>
+    <h2>Powerful Utility Tools</h2>
+    <p>
+        Berbagai kategori utilitas dalam satu platform
+        dengan navigasi yang praktis dan mudah dipahami.
+    </p>
+</div>
+
+<div class="features-grid">
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">⚙️</div>
+        <h3>System Tools</h3>
+        <p>Informasi dan utilitas sistem perangkat Android.</p>
+    </div>
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">🛡️</div>
+        <h3>Security Center</h3>
+        <p>Informasi keamanan dan pengelolaan izin aplikasi.</p>
+    </div>
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">📁</div>
+        <h3>File Management</h3>
+        <p>Pengelolaan file dan informasi penyimpanan perangkat.</p>
+    </div>
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3>Device Information</h3>
+        <p>Informasi perangkat, versi Android, dan spesifikasi sistem.</p>
+    </div>
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">🔧</div>
+        <h3>Quick Utilities</h3>
+        <p>Akses praktis menuju berbagai fitur utilitas.</p>
+    </div>
+
+    <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3>Smart Interface</h3>
+        <p>Desain antarmuka sederhana, responsif, dan modern.</p>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="content-section" id="about">
+<div class="container">
+
+<div class="about-box reveal">
+
+<div>
+    <div class="tag">ABOUT APPLICATION</div>
+
+    <h2>
+        More Than Just<br>
+        <span class="gradient-text">Utility Tools.</span>
+    </h2>
+
+    <p>
+        TOOLS UTILITY MOD merupakan konsep platform
+        utilitas Android yang mengutamakan kemudahan,
+        tampilan modern, serta akses fitur yang terorganisasi.
+    </p>
+
+    <br>
+
+    <a href="#download" class="btn btn-primary">
+        Explore Application →
+    </a>
+</div>
+
+<div class="about-list">
+
+    <div class="about-item">
+        <span class="check">✓</span>
+        Modern Dark Interface
+    </div>
+
+    <div class="about-item">
+        <span class="check">✓</span>
+        Easy Navigation
+    </div>
+
+    <div class="about-item">
+        <span class="check">✓</span>
+        Organized Utility Features
+    </div>
+
+    <div class="about-item">
+        <span class="check">✓</span>
+        Android Friendly Design
+    </div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SECURITY -->
+
+<section class="content-section" id="security">
+<div class="container">
+
+<div class="section-heading reveal">
+    <small>PRIVACY & SECURITY</small>
+    <h2>Your Privacy Matters</h2>
+    <p>
+        Transparansi penggunaan aplikasi merupakan bagian
+        penting dari pengalaman pengguna.
+    </p>
+</div>
+
+<div class="security-card reveal">
+
+    <div class="security-icon">🔐</div>
+
+    <div>
+        <h3>Permission Transparency</h3>
+        <p>
+            Setiap izin Android harus digunakan sesuai fungsi
+            yang benar-benar diperlukan. Informasi tujuan
+            akses harus dijelaskan sebelum pengguna memberikan
+            persetujuan. Pengguna tetap memiliki kendali atas
+            izin perangkat melalui pengaturan Android.
+        </p>
+    </div>
+
+</div>
+
+</div>
+</section>
+
+<!-- DOWNLOAD -->
+
+<section class="download-section" id="download">
+<div class="container">
+
+<div class="download-box reveal">
+
+    <div class="feature-icon" style="margin:auto;font-size:32px">
+        🧰
+    </div>
+
+    <h2>
+        Get <span class="gradient-text">TOOLS UTILITY MOD</span>
+    </h2>
+
+    <p>
+        Siap menjelajahi pengalaman utilitas Android
+        dengan tampilan modern? Dapatkan aplikasi melalui
+        tautan distribusi resmi yang tersedia.
+    </p>
+
+    <a href="javascript:void(0)" id="downloadBtn"
+       class="btn btn-primary">
+        ⬇ DOWNLOAD APK
+    </a>
+
+    <div class="version-info">
+        <span>📱 Android</span>
+        <span>📦 Version 1.0.0</span>
+        <span>🧰 Utility Tools</span>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="content-section" id="faq">
+<div class="container">
+
+<div class="section-heading reveal">
+    <small>HELP CENTER</small>
+    <h2>Frequently Asked Questions</h2>
+    <p>Informasi umum mengenai TOOLS UTILITY MOD.</p>
+</div>
+
+<div class="faq-list">
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Apa itu TOOLS UTILITY MOD?
+            <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+            TOOLS UTILITY MOD adalah konsep aplikasi utilitas
+            Android untuk menyediakan berbagai fitur perangkat
+            dalam satu antarmuka.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Apakah aplikasi tersedia untuk Android?
+            <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+            Website ini dirancang untuk memperkenalkan aplikasi
+            Android. Kompatibilitas versi Android harus disesuaikan
+            dengan versi APK yang diterbitkan.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Apakah aplikasi memerlukan izin khusus?
+            <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+            Beberapa fitur mungkin memerlukan izin tertentu.
+            Izin hanya boleh diminta jika diperlukan oleh
+            fungsi yang digunakan.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Bagaimana cara mengunduh aplikasi?
+            <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+            Gunakan tombol Download APK setelah tautan
+            distribusi resmi tersedia.
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-top">
+
+    <div>
+        <a href="#home" class="brand">
+            <div class="brand-icon">🧰</div>
+            <div class="brand-name">
+                TOOLS <span>UTILITY MOD</span>
+            </div>
+        </a>
+
+        <p class="footer-description">
+            Modern Android Utility Platform.
+            Akses berbagai informasi dan utilitas
+            perangkat dalam satu tempat.
+        </p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About Us</a>
+        <a href="#download">Download</a>
+    </div>
+
+    <div class="footer-links">
+        <h4>Information</h4>
+        <a href="#security">Privacy & Security</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:support@example.com">Contact Support</a>
+    </div>
+
+</div>
+
+<div class="copyright">
+    <span>© <span id="year"></span> TOOLS UTILITY MOD. All Rights Reserved.</span>
+    <span>Designed for Android Utility Experience.</span>
+</div>
+
+</div>
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+    menuBtn.textContent =
+        navLinks.classList.contains("show") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.textContent = "☰";
+    });
+});
+
+// FAQ ACCORDION
+
+document.querySelectorAll(".faq-question").forEach(question => {
+    question.addEventListener("click", () => {
+        const current = question.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(item => {
+            if (item !== current) {
+                item.classList.remove("active");
+            }
+        });
+
+        current.classList.toggle("active");
+    });
+});
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// APK DOWNLOAD CONFIGURATION
+
+// Masukkan URL APK milik Anda di sini.
+// Contoh: https://domainanda.com/download/tools-utility-mod.apk
+
+const APK_DOWNLOAD_URL = "";
+
+document.getElementById("downloadBtn").addEventListener("click", () => {
+
+    if (!APK_DOWNLOAD_URL) {
+        alert("Link download APK belum dikonfigurasi. Silakan hubungi pengelola aplikasi.");
+        return;
+    }
+
+    window.open(APK_DOWNLOAD_URL, "_blank", "noopener,noreferrer");
+
+});
+
+</script>
+
+</body>
+</html>
